@@ -1,0 +1,2 @@
+Hi, my name is Alex. I am learning Git and GitHub.
+I enjoy coding, problem solving, and building new projects.
